@@ -16,12 +16,6 @@ Sistema open-source de evaluación clínica por estaciones.
 
 Repositorio: [TeleECOEthel](https://github.com/ethelnathaly-rl/TeleECOEthel)
 
-### AgendaCDCM
-
-Agenda actualizada y de seguimiento real para actividades del CDCM.
-
-Repositorio: [AgendaCDCM](https://github.com/ethelnathaly-rl/AgendaCDCM)
-
 ## En qué estoy enfocada
 
 - Salud digital aplicada a problemas reales.
